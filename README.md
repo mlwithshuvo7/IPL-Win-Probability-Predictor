@@ -38,7 +38,7 @@ Dataset contains historical IPL match data including:
 Models tested:
 - Logistic Regression
 - Random Forest
-- XGBoost *(optional)*
+- XGBoost 
 
 Final Model Selected: **Logistic Regression** 
 
