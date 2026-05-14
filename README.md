@@ -19,7 +19,7 @@ Dataset contains historical IPL match data including:
 - Runs, wickets, overs
 - Target score
 
-📌 Dataset Source: *(Add Kaggle/CSV link here)*
+📌 Dataset Source: *((https://www.kaggle.com/datasets/ramjidoolla/ipl-data-set))*
 
 ## ⚙️ Features Used
 - Batting Team
